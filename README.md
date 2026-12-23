@@ -1,15 +1,15 @@
 # Computer-Applications-Tasks
 A collection of my practical assignments and tasks completed using Microsoft Word, Microsoft Excel, and Snap!. This repository contains my learning activities, projects, and coursework.
 ##Subjects Covered
-##1. Microsoft Word
+### 1. Microsoft Word
   - Document Formatting
   - Tables and Page layouts
   - Practical Assidnments
-##2. Microsoft Excel
+## 2. Microsoft Excel
   - Formula and Functions
   - Data Organization
   - Worksheets and calculations
-##3. Snap!
+### 3. Snap!
  -  Visual Programming
   - Programming Concepts
    -Practical Projects
